@@ -78,7 +78,7 @@ h1 span, .section-heading h2 span, .contact-copy h2 span { color: transparent; b
 .section-about { background: #091321; }
 .about-grid { display: grid; grid-template-columns: .82fr 1.18fr; align-items: center; gap: 90px; }
 .about-visual { position: relative; padding: 0 0 20px 10px; }
-.profile-photo { display: block; width: 100%; height: auto; aspect-ratio: 827 / 1063; object-fit: cover; border: 1px solid rgba(102, 228, 230, .17); border-radius: 10px; background: #fff; }
+.profile-photo { display: block; width: 100%; height: auto; aspect-ratio: 683 / 1280; object-fit: contain; object-position: center; border: 1px solid rgba(102, 228, 230, .17); border-radius: 10px; background: #fff; }
 .about-note { position: absolute; right: -25px; bottom: 0; z-index: 1; display: flex; align-items: center; gap: 9px; padding: 12px 15px; border: 1px solid var(--border); border-radius: 7px; background: #111f31; color: var(--muted-light); font-size: 10px; }
 .note-spark { color: var(--purple); font-size: 15px; }
 .about-copy { color: var(--muted); font-size: 13px; line-height: 1.95; }
